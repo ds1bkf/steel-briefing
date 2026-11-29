@@ -3,102 +3,84 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 7.17
+"end": 6.38
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 8.17,
-"end": 43.18
+"start": 7.38,
+"end": 30.18
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 43.68,
-"end": 56.67
+"start": 30.68,
+"end": 44.0
 },
 {
 "group": "global",
-"label": "세계 - 미국 성장률과 물가",
-"start": 57.67,
-"end": 88.46
+"label": "세계 - OPEC+ 결정 연기",
+"start": 45.0,
+"end": 75.02
 },
 {
 "group": "global",
-"label": "세계 - 차기 유럽중앙은행 총재",
-"start": 88.96,
-"end": 116.7
+"label": "세계 - 일본은행 인상론",
+"start": 75.52,
+"end": 107.1
 },
 {
 "group": "steel",
-"label": "철강 - 현대제철 고철 사급단가",
-"start": 117.7,
-"end": 147.54
+"label": "철강 - 철근 기준가 인하",
+"start": 108.1,
+"end": 141.18
 },
 {
 "group": "steel",
-"label": "철강 - 휴스틸 강관 할인율",
-"start": 148.04,
-"end": 174.15
+"label": "철강 - 포스코 임금 타결",
+"start": 141.68,
+"end": 171.32
 },
 {
 "group": "steel",
-"label": "철강 - 이번 주 유통가격",
-"start": 174.65,
-"end": 207.19
+"label": "철강 - 건설사 대금 회수",
+"start": 171.82,
+"end": 204.36
 },
 {
 "group": "steel",
-"label": "철강 - 포스코 스테인리스 가격",
-"start": 207.69,
-"end": 233.95
+"label": "철강 - 중국 점결탄 원가",
+"start": 204.86,
+"end": 234.04
 },
 {
 "group": "steel",
-"label": "철강 - 전기요금과 철강 3사",
-"start": 234.45,
-"end": 266.99
-},
-{
-"group": "steel",
-"label": "철강 - 유럽 탄소국경조정 일정",
-"start": 267.49,
-"end": 295.81
-},
-{
-"group": "steel",
-"label": "철강 - 발레 철광석 광산 재가동",
-"start": 296.31,
-"end": 325.42
-},
-{
-"group": "steel",
-"label": "철강 - 공장과 데이터센터 건설 수주",
-"start": 325.92,
-"end": 354.89
+"label": "철강 - 한베트남 산업협력",
+"start": 234.54,
+"end": 261.83
 },
 {
 "group": "domestic",
-"label": "국내 - 한은 기준금리 인상",
-"start": 355.89,
-"end": 384.81
+"label": "국내 - 중기 경기전망",
+"start": 262.83,
+"end": 292.21
 },
 {
 "group": "domestic",
-"label": "국내 - 철도노조 준법투쟁",
-"start": 385.31,
-"end": 413.7
+"label": "국내 - 정년 연장안",
+"start": 292.71,
+"end": 319.92
 },
 {
 "group": "domestic",
-"label": "국내 - 가계 실질소득 감소",
-"start": 414.2,
-"end": 443.58
+"label": "국내 - 공공요금 인상",
+"start": 320.42,
+"end": 346.08
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 444.58,
-"end": 456.92
+"start": 347.08,
+"end": 365.39
 }
 ]
