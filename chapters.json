@@ -3,84 +3,78 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.38
+"end": 6.06
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.38,
-"end": 30.18
-},
-{
-"group": "weather",
-"label": "오늘 배차",
-"start": 30.68,
-"end": 44.0
+"start": 7.06,
+"end": 36.82
 },
 {
 "group": "global",
-"label": "세계 - OPEC+ 결정 연기",
-"start": 45.0,
-"end": 75.02
+"label": "세계 - 연준 12월 인상과 고용보고서",
+"start": 37.82,
+"end": 67.78
 },
 {
 "group": "global",
-"label": "세계 - 일본은행 인상론",
-"start": 75.52,
-"end": 107.1
+"label": "세계 - 일본 10월 광공업생산",
+"start": 68.28,
+"end": 95.68
 },
 {
 "group": "steel",
-"label": "철강 - 철근 기준가 인하",
-"start": 108.1,
-"end": 141.18
+"label": "철강 - 12월 철근 80만원",
+"start": 96.68,
+"end": 127.81
 },
 {
 "group": "steel",
-"label": "철강 - 포스코 임금 타결",
-"start": 141.68,
-"end": 171.32
+"label": "철강 - 원화 강세와 원엔 최저",
+"start": 128.31,
+"end": 155.67
 },
 {
 "group": "steel",
-"label": "철강 - 건설사 대금 회수",
-"start": 171.82,
-"end": 204.36
+"label": "철강 - 일본 도금강판 반덤핑",
+"start": 156.17,
+"end": 183.46
 },
 {
 "group": "steel",
-"label": "철강 - 중국 점결탄 원가",
-"start": 204.86,
-"end": 234.04
+"label": "철강 - 재건축과 발전소 수주",
+"start": 183.96,
+"end": 214.37
 },
 {
 "group": "steel",
-"label": "철강 - 한베트남 산업협력",
-"start": 234.54,
-"end": 261.83
+"label": "철강 - 해외 스테인리스 인상",
+"start": 214.87,
+"end": 242.88
 },
 {
 "group": "domestic",
-"label": "국내 - 중기 경기전망",
-"start": 262.83,
-"end": 292.21
+"label": "국내 - 강릉 산불과 고속도로 통제",
+"start": 243.88,
+"end": 271.74
 },
 {
 "group": "domestic",
-"label": "국내 - 정년 연장안",
-"start": 292.71,
-"end": 319.92
+"label": "국내 - 10월 산업활동 감소",
+"start": 272.24,
+"end": 298.16
 },
 {
 "group": "domestic",
-"label": "국내 - 공공요금 인상",
-"start": 320.42,
-"end": 346.08
+"label": "국내 - 재경위 세법 의결",
+"start": 298.66,
+"end": 326.98
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 347.08,
-"end": 365.39
+"start": 327.98,
+"end": 343.36
 }
 ]
