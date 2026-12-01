@@ -3,84 +3,84 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.18
+"end": 6.26
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.18,
-"end": 33.56
+"start": 7.26,
+"end": 31.5
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 34.06,
-"end": 48.94
+"start": 32.0,
+"end": 46.88
 },
 {
 "group": "global",
 "label": "세계 - 호르무즈 공격 우려와 유가",
-"start": 49.94,
-"end": 76.96
+"start": 47.88,
+"end": 74.9
 },
 {
 "group": "global",
 "label": "세계 - 트럼프 관세 발언",
-"start": 77.46,
-"end": 103.26
+"start": 75.4,
+"end": 101.2
 },
 {
 "group": "steel",
 "label": "철강 - 철근 제강사 재고",
-"start": 104.26,
-"end": 130.78
+"start": 102.2,
+"end": 128.58
 },
 {
 "group": "steel",
 "label": "철강 - 중국산 봉강 잠정관세",
-"start": 131.28,
-"end": 157.73
+"start": 129.08,
+"end": 151.56
 },
 {
 "group": "steel",
 "label": "철강 - 철스크랩 하락세 멈춤",
-"start": 158.23,
-"end": 181.75
+"start": 152.06,
+"end": 175.58
 },
 {
 "group": "steel",
 "label": "철강 - 완성차 11월 판매",
-"start": 182.25,
-"end": 205.32
+"start": 176.08,
+"end": 199.15
 },
 {
 "group": "steel",
 "label": "철강 - 유럽 탄소국경조정 확대",
-"start": 205.82,
-"end": 233.37
+"start": 199.65,
+"end": 227.51
 },
 {
 "group": "domestic",
 "label": "국내 - 금리 조정 불가피 발언",
-"start": 234.37,
-"end": 260.22
+"start": 228.51,
+"end": 253.33
 },
 {
 "group": "domestic",
 "label": "국내 - 석유 최고가격제 첫 정산",
-"start": 260.72,
-"end": 285.92
+"start": 253.83,
+"end": 279.03
 },
 {
 "group": "domestic",
 "label": "국내 - 11월 수출 사상 최대",
-"start": 286.42,
-"end": 311.88
+"start": 279.53,
+"end": 304.99
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 312.88,
-"end": 328.53
+"start": 305.99,
+"end": 320.34
 }
 ]
