@@ -3,78 +3,78 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.06
+"end": 5.92
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.06,
-"end": 36.82
+"start": 6.92,
+"end": 37.33
 },
 {
 "group": "global",
 "label": "세계 - 연준 12월 인상과 고용보고서",
-"start": 37.82,
-"end": 67.78
+"start": 38.33,
+"end": 68.35
 },
 {
 "group": "global",
 "label": "세계 - 일본 10월 광공업생산",
-"start": 68.28,
-"end": 95.68
+"start": 68.85,
+"end": 96.93
 },
 {
 "group": "steel",
 "label": "철강 - 12월 철근 80만원",
-"start": 96.68,
-"end": 127.81
+"start": 97.93,
+"end": 130.81
 },
 {
 "group": "steel",
 "label": "철강 - 원화 강세와 원엔 최저",
-"start": 128.31,
-"end": 155.67
+"start": 131.31,
+"end": 160.28
 },
 {
 "group": "steel",
 "label": "철강 - 일본 도금강판 반덤핑",
-"start": 156.17,
-"end": 183.46
+"start": 160.78,
+"end": 183.96
 },
 {
 "group": "steel",
 "label": "철강 - 재건축과 발전소 수주",
-"start": 183.96,
-"end": 214.37
+"start": 184.46,
+"end": 214.75
 },
 {
 "group": "steel",
 "label": "철강 - 해외 스테인리스 인상",
-"start": 214.87,
-"end": 242.88
+"start": 215.25,
+"end": 241.96
 },
 {
 "group": "domestic",
 "label": "국내 - 강릉 산불과 고속도로 통제",
-"start": 243.88,
-"end": 271.74
+"start": 242.96,
+"end": 270.83
 },
 {
 "group": "domestic",
 "label": "국내 - 10월 산업활동 감소",
-"start": 272.24,
-"end": 298.16
+"start": 271.33,
+"end": 296.14
 },
 {
 "group": "domestic",
 "label": "국내 - 재경위 세법 의결",
-"start": 298.66,
-"end": 326.98
+"start": 296.64,
+"end": 324.39
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 327.98,
-"end": 343.36
+"start": 325.39,
+"end": 342.09
 }
 ]
