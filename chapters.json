@@ -3,90 +3,90 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 5.99
+"end": 7.02
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 6.99,
-"end": 43.18
+"start": 8.02,
+"end": 44.22
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 43.68,
-"end": 59.93
+"start": 44.72,
+"end": 60.56
 },
 {
 "group": "global",
 "label": "세계 - 미국 인프라 인허가 단축법",
-"start": 60.93,
-"end": 91.34
+"start": 61.56,
+"end": 90.33
 },
 {
 "group": "global",
 "label": "세계 - 포드 독일 생산 중단",
-"start": 91.84,
-"end": 121.79
+"start": 90.83,
+"end": 119.49
 },
 {
 "group": "steel",
 "label": "철강 - 현대제철 철스크랩 인하",
-"start": 122.79,
-"end": 153.39
+"start": 120.49,
+"end": 151.09
 },
 {
 "group": "steel",
 "label": "철강 - 철강 원부자재 할당관세",
-"start": 153.89,
-"end": 184.64
+"start": 151.59,
+"end": 181.61
 },
 {
 "group": "steel",
 "label": "철강 - 11월 철근과 H형강 수입",
-"start": 185.14,
-"end": 217.3
+"start": 182.11,
+"end": 215.18
 },
 {
 "group": "steel",
 "label": "철강 - 중국 철강 경기",
-"start": 217.8,
-"end": 249.57
+"start": 215.68,
+"end": 247.46
 },
 {
 "group": "steel",
 "label": "철강 - 포스코 단체교섭 마무리",
-"start": 250.07,
-"end": 283.94
+"start": 247.96,
+"end": 280.96
 },
 {
 "group": "domestic",
 "label": "국내 - 11월 소비자물가",
-"start": 284.94,
-"end": 317.36
+"start": 281.96,
+"end": 313.02
 },
 {
 "group": "domestic",
 "label": "국내 - 내년 예산 825조원 통과",
-"start": 317.86,
-"end": 349.06
+"start": 313.52,
+"end": 346.52
 },
 {
 "group": "domestic",
 "label": "국내 - 공공매입임대 확대",
-"start": 349.56,
-"end": 377.11
+"start": 347.02,
+"end": 376.2
 },
 {
 "group": "domestic",
 "label": "국내 - 정년 65세 법안 발의",
-"start": 377.61,
-"end": 406.27
+"start": 376.7,
+"end": 406.53
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 407.27,
-"end": 422.0
+"start": 407.53,
+"end": 422.15
 }
 ]
