@@ -3,90 +3,90 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 7.02
+"end": 6.57
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 8.02,
-"end": 44.22
+"start": 7.57,
+"end": 35.89
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 44.72,
-"end": 60.56
+"start": 36.39,
+"end": 55.76
 },
 {
 "group": "global",
-"label": "세계 - 미국 인프라 인허가 단축법",
-"start": 61.56,
-"end": 90.33
+"label": "세계 - 미국 고용·서비스업 지표",
+"start": 56.76,
+"end": 88.6
 },
 {
 "group": "global",
-"label": "세계 - 포드 독일 생산 중단",
-"start": 90.83,
-"end": 119.49
+"label": "세계 - 국금센터 내년 전망",
+"start": 89.1,
+"end": 122.75
 },
 {
 "group": "steel",
-"label": "철강 - 현대제철 철스크랩 인하",
-"start": 120.49,
-"end": 151.09
+"label": "철강 - 원달러·원엔 환율",
+"start": 123.75,
+"end": 159.03
 },
 {
 "group": "steel",
-"label": "철강 - 철강 원부자재 할당관세",
-"start": 151.59,
-"end": 181.61
+"label": "철강 - 철근·에이치형강 유통가",
+"start": 159.53,
+"end": 182.02
 },
 {
 "group": "steel",
-"label": "철강 - 11월 철근과 H형강 수입",
-"start": 182.11,
-"end": 215.18
+"label": "철강 - 열연 수입대응재 반등",
+"start": 182.52,
+"end": 213.65
 },
 {
 "group": "steel",
-"label": "철강 - 중국 철강 경기",
-"start": 215.68,
-"end": 247.46
+"label": "철강 - 현대차 울산 전기차 공장",
+"start": 214.15,
+"end": 250.22
 },
 {
 "group": "steel",
-"label": "철강 - 포스코 단체교섭 마무리",
-"start": 247.96,
-"end": 280.96
+"label": "철강 - 니켈·스테인리스",
+"start": 250.72,
+"end": 282.95
 },
 {
 "group": "domestic",
-"label": "국내 - 11월 소비자물가",
-"start": 281.96,
-"end": 313.02
+"label": "국내 - 신보 보증 80조원",
+"start": 283.95,
+"end": 309.3
 },
 {
 "group": "domestic",
-"label": "국내 - 내년 예산 825조원 통과",
-"start": 313.52,
-"end": 346.52
+"label": "국내 - 국가철도망 103조원",
+"start": 309.8,
+"end": 340.47
 },
 {
 "group": "domestic",
-"label": "국내 - 공공매입임대 확대",
-"start": 347.02,
-"end": 376.2
+"label": "국내 - 화물차 안전운임 인상",
+"start": 340.97,
+"end": 370.85
 },
 {
 "group": "domestic",
-"label": "국내 - 정년 65세 법안 발의",
-"start": 376.7,
-"end": 406.53
+"label": "국내 - 서울 아파트값 하락 전환",
+"start": 371.35,
+"end": 397.92
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 407.53,
-"end": 422.15
+"start": 398.92,
+"end": 414.71
 }
 ]
