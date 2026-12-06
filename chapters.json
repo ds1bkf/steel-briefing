@@ -3,90 +3,84 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.57
+"end": 6.71
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.57,
-"end": 35.89
+"start": 7.71,
+"end": 32.34
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 36.39,
-"end": 55.76
+"start": 32.84,
+"end": 47.84
 },
 {
 "group": "global",
-"label": "세계 - 미국 고용·서비스업 지표",
-"start": 56.76,
-"end": 88.6
+"label": "세계 - 미 연준 FOMC",
+"start": 48.84,
+"end": 78.48
 },
 {
 "group": "global",
-"label": "세계 - 국금센터 내년 전망",
-"start": 89.1,
-"end": 122.75
+"label": "세계 - 일본은행 인상 방침",
+"start": 78.98,
+"end": 106.6
+},
+{
+"group": "global",
+"label": "세계 - 국제유가",
+"start": 107.1,
+"end": 133.62
 },
 {
 "group": "steel",
-"label": "철강 - 원달러·원엔 환율",
-"start": 123.75,
-"end": 159.03
+"label": "철강 - 철근 12월 감산",
+"start": 134.62,
+"end": 165.87
 },
 {
 "group": "steel",
-"label": "철강 - 철근·에이치형강 유통가",
-"start": 159.53,
-"end": 182.02
+"label": "철강 - 일본 도금강판 반덤핑",
+"start": 166.37,
+"end": 196.9
 },
 {
 "group": "steel",
-"label": "철강 - 열연 수입대응재 반등",
-"start": 182.52,
-"end": 213.65
+"label": "철강 - 미국 후육 각관 판정",
+"start": 197.4,
+"end": 220.58
 },
 {
 "group": "steel",
-"label": "철강 - 현대차 울산 전기차 공장",
-"start": 214.15,
-"end": 250.22
-},
-{
-"group": "steel",
-"label": "철강 - 니켈·스테인리스",
-"start": 250.72,
-"end": 282.95
+"label": "철강 - 아연괴 가격 인하",
+"start": 221.08,
+"end": 240.04
 },
 {
 "group": "domestic",
-"label": "국내 - 신보 보증 80조원",
-"start": 283.95,
-"end": 309.3
+"label": "국내 - 내년 수출 전망",
+"start": 241.04,
+"end": 269.36
 },
 {
 "group": "domestic",
-"label": "국내 - 국가철도망 103조원",
-"start": 309.8,
-"end": 340.47
+"label": "국내 - 지에스건설 정비사업",
+"start": 269.86,
+"end": 297.15
 },
 {
 "group": "domestic",
-"label": "국내 - 화물차 안전운임 인상",
-"start": 340.97,
-"end": 370.85
-},
-{
-"group": "domestic",
-"label": "국내 - 서울 아파트값 하락 전환",
-"start": 371.35,
-"end": 397.92
+"label": "국내 - 경남 건설업 폐업",
+"start": 297.65,
+"end": 318.89
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 398.92,
-"end": 414.71
+"start": 319.89,
+"end": 339.11
 }
 ]
