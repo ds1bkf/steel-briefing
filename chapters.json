@@ -3,84 +3,84 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.71
+"end": 6.33
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.71,
-"end": 32.34
+"start": 7.33,
+"end": 35.0
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 32.84,
-"end": 47.84
+"start": 35.5,
+"end": 50.38
 },
 {
 "group": "global",
-"label": "세계 - 미 연준 FOMC",
-"start": 48.84,
-"end": 78.48
+"label": "세계 - 중국 내년 내수·고용 우선",
+"start": 51.38,
+"end": 83.68
 },
 {
 "group": "global",
-"label": "세계 - 일본은행 인상 방침",
-"start": 78.98,
-"end": 106.6
-},
-{
-"group": "global",
-"label": "세계 - 국제유가",
-"start": 107.1,
-"end": 133.62
+"label": "세계 - 대미 관세·투자금 송금",
+"start": 84.18,
+"end": 115.96
 },
 {
 "group": "steel",
-"label": "철강 - 철근 12월 감산",
-"start": 134.62,
-"end": 165.87
+"label": "철강 - 대한제강 평택공장 이전 검토",
+"start": 116.96,
+"end": 143.6
 },
 {
 "group": "steel",
-"label": "철강 - 일본 도금강판 반덤핑",
-"start": 166.37,
-"end": 196.9
+"label": "철강 - 중국철강협회 수출 질서",
+"start": 144.1,
+"end": 171.58
 },
 {
 "group": "steel",
-"label": "철강 - 미국 후육 각관 판정",
-"start": 197.4,
-"end": 220.58
+"label": "철강 - EU 탄소국경제도 첫 신고",
+"start": 172.08,
+"end": 205.68
 },
 {
 "group": "steel",
-"label": "철강 - 아연괴 가격 인하",
-"start": 221.08,
-"end": 240.04
+"label": "철강 - 세계 철근 수급 악화",
+"start": 206.18,
+"end": 237.24
 },
 {
 "group": "domestic",
-"label": "국내 - 내년 수출 전망",
-"start": 241.04,
-"end": 269.36
+"label": "국내 - 7차 공항개발계획",
+"start": 238.24,
+"end": 270.47
 },
 {
 "group": "domestic",
-"label": "국내 - 지에스건설 정비사업",
-"start": 269.86,
-"end": 297.15
+"label": "국내 - 지방 노동감독 시행",
+"start": 270.97,
+"end": 304.95
 },
 {
 "group": "domestic",
-"label": "국내 - 경남 건설업 폐업",
-"start": 297.65,
-"end": 318.89
+"label": "국내 - 회사채 만기 1분기 집중",
+"start": 305.45,
+"end": 336.24
+},
+{
+"group": "domestic",
+"label": "국내 - 엘지엔솔 사이버 공격",
+"start": 336.74,
+"end": 366.7
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 319.89,
-"end": 339.11
+"start": 367.7,
+"end": 382.77
 }
 ]
