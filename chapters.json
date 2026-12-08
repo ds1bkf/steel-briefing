@@ -9,90 +9,90 @@
 "group": "weather",
 "label": "오늘 날씨",
 "start": 6.99,
-"end": 32.65
+"end": 26.86
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 33.15,
-"end": 54.39
+"start": 27.36,
+"end": 36.27
 },
 {
 "group": "global",
 "label": "세계 - 미 셧다운 고비",
-"start": 55.39,
-"end": 83.25
+"start": 37.27,
+"end": 64.63
 },
 {
 "group": "global",
 "label": "세계 - 일본 역성장",
-"start": 83.75,
-"end": 106.02
+"start": 65.13,
+"end": 87.4
 },
 {
 "group": "steel",
 "label": "철강 - 철근 유통가",
-"start": 107.02,
-"end": 136.14
+"start": 88.4,
+"end": 119.84
 },
 {
 "group": "steel",
 "label": "철강 - 중국 철강 수출",
-"start": 136.64,
-"end": 158.4
+"start": 120.34,
+"end": 142.61
 },
 {
 "group": "steel",
 "label": "철강 - 유정용강관 반덤핑",
-"start": 158.9,
-"end": 180.48
+"start": 143.11,
+"end": 165.65
 },
 {
 "group": "steel",
 "label": "철강 - 태양광 구조물",
-"start": 180.98,
-"end": 208.65
+"start": 166.15,
+"end": 195.98
 },
 {
 "group": "steel",
 "label": "철강 - 철스크랩 수입",
-"start": 209.15,
-"end": 237.62
+"start": 196.48,
+"end": 226.43
 },
 {
 "group": "steel",
 "label": "철강 - 스테인리스",
-"start": 238.12,
-"end": 263.77
+"start": 226.93,
+"end": 252.66
 },
 {
 "group": "domestic",
 "label": "국내 - 철도 총파업 예고",
-"start": 264.77,
-"end": 288.29
+"start": 253.66,
+"end": 279.84
 },
 {
 "group": "domestic",
 "label": "국내 - 한은 긴축 유지",
-"start": 288.79,
-"end": 310.63
+"start": 280.34,
+"end": 304.39
 },
 {
 "group": "domestic",
 "label": "국내 - 기업 외화예금",
-"start": 311.13,
-"end": 336.33
+"start": 304.89,
+"end": 332.11
 },
 {
 "group": "domestic",
 "label": "국내 - 건설기준 디지털화",
-"start": 336.83,
-"end": 365.49
+"start": 332.61,
+"end": 361.79
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 366.49,
-"end": 382.93
+"start": 362.79,
+"end": 377.72
 }
 ]
