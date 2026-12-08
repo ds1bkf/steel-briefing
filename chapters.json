@@ -3,84 +3,96 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.33
+"end": 5.99
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.33,
-"end": 34.09
+"start": 6.99,
+"end": 32.65
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 34.59,
-"end": 50.43
+"start": 33.15,
+"end": 54.39
 },
 {
 "group": "global",
-"label": "세계 - 중국 내년 내수·고용 우선",
-"start": 51.43,
-"end": 84.04
+"label": "세계 - 미 셧다운 고비",
+"start": 55.39,
+"end": 83.25
 },
 {
 "group": "global",
-"label": "세계 - 대미 관세·투자금 송금",
-"start": 84.54,
-"end": 116.32
+"label": "세계 - 일본 역성장",
+"start": 83.75,
+"end": 106.02
 },
 {
 "group": "steel",
-"label": "철강 - 대한제강 평택공장 이전 검토",
-"start": 117.32,
-"end": 146.5
+"label": "철강 - 철근 유통가",
+"start": 107.02,
+"end": 136.14
 },
 {
 "group": "steel",
-"label": "철강 - 중국철강협회 수출 질서",
-"start": 147.0,
-"end": 174.82
+"label": "철강 - 중국 철강 수출",
+"start": 136.64,
+"end": 158.4
 },
 {
 "group": "steel",
-"label": "철강 - EU 탄소국경제도 첫 신고",
-"start": 175.32,
-"end": 207.74
+"label": "철강 - 유정용강관 반덤핑",
+"start": 158.9,
+"end": 180.48
 },
 {
 "group": "steel",
-"label": "철강 - 세계 철근 수급 악화",
-"start": 208.24,
-"end": 239.3
+"label": "철강 - 태양광 구조물",
+"start": 180.98,
+"end": 208.65
+},
+{
+"group": "steel",
+"label": "철강 - 철스크랩 수입",
+"start": 209.15,
+"end": 237.62
+},
+{
+"group": "steel",
+"label": "철강 - 스테인리스",
+"start": 238.12,
+"end": 263.77
 },
 {
 "group": "domestic",
-"label": "국내 - 7차 공항개발계획",
-"start": 240.3,
-"end": 269.41
+"label": "국내 - 철도 총파업 예고",
+"start": 264.77,
+"end": 288.29
 },
 {
 "group": "domestic",
-"label": "국내 - 지방 노동감독 시행",
-"start": 269.91,
-"end": 304.28
+"label": "국내 - 한은 긴축 유지",
+"start": 288.79,
+"end": 310.63
 },
 {
 "group": "domestic",
-"label": "국내 - 회사채 만기 1분기 집중",
-"start": 304.78,
-"end": 334.28
+"label": "국내 - 기업 외화예금",
+"start": 311.13,
+"end": 336.33
 },
 {
 "group": "domestic",
-"label": "국내 - 엘지엔솔 사이버 공격",
-"start": 334.78,
-"end": 364.73
+"label": "국내 - 건설기준 디지털화",
+"start": 336.83,
+"end": 365.49
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 365.73,
-"end": 381.18
+"start": 366.49,
+"end": 382.93
 }
 ]
