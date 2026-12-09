@@ -3,96 +3,90 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 5.99
+"end": 6.83
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 6.99,
-"end": 26.86
+"start": 7.83,
+"end": 28.62
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 27.36,
-"end": 36.27
+"start": 29.12,
+"end": 42.29
 },
 {
 "group": "global",
-"label": "세계 - 미 셧다운 고비",
-"start": 37.27,
-"end": 64.63
+"label": "세계 - 미 연준 금리 인상",
+"start": 43.29,
+"end": 70.39
 },
 {
 "group": "global",
-"label": "세계 - 일본 역성장",
-"start": 65.13,
-"end": 87.4
+"label": "세계 - 중국 생산자물가",
+"start": 70.89,
+"end": 98.37
+},
+{
+"group": "global",
+"label": "세계 - 유럽연합 킬 스위치",
+"start": 98.87,
+"end": 121.81
 },
 {
 "group": "steel",
-"label": "철강 - 철근 유통가",
-"start": 88.4,
-"end": 119.84
+"label": "철강 - 열연 물량 부족",
+"start": 122.81,
+"end": 149.33
 },
 {
 "group": "steel",
-"label": "철강 - 중국 철강 수출",
-"start": 120.34,
-"end": 142.61
+"label": "철강 - 대만 냉연 반덤핑",
+"start": 149.83,
+"end": 177.91
 },
 {
 "group": "steel",
-"label": "철강 - 유정용강관 반덤핑",
-"start": 143.11,
-"end": 165.65
+"label": "철강 - 10월 주택 인허가",
+"start": 178.41,
+"end": 204.67
 },
 {
 "group": "steel",
-"label": "철강 - 태양광 구조물",
-"start": 166.15,
-"end": 195.98
+"label": "철강 - 샌드위치패널 기준",
+"start": 205.17,
+"end": 228.81
 },
 {
 "group": "steel",
-"label": "철강 - 철스크랩 수입",
-"start": 196.48,
-"end": 226.43
-},
-{
-"group": "steel",
-"label": "철강 - 스테인리스",
-"start": 226.93,
-"end": 252.66
+"label": "철강 - 한화오션 수주",
+"start": 229.31,
+"end": 256.21
 },
 {
 "group": "domestic",
-"label": "국내 - 철도 총파업 예고",
-"start": 253.66,
-"end": 279.84
+"label": "국내 - 재건축 재개발 공공관리",
+"start": 257.21,
+"end": 286.52
 },
 {
 "group": "domestic",
-"label": "국내 - 한은 긴축 유지",
-"start": 280.34,
-"end": 304.39
+"label": "국내 - 철도산업 기본계획",
+"start": 287.02,
+"end": 313.01
 },
 {
 "group": "domestic",
-"label": "국내 - 기업 외화예금",
-"start": 304.89,
-"end": 332.11
-},
-{
-"group": "domestic",
-"label": "국내 - 건설기준 디지털화",
-"start": 332.61,
-"end": 361.79
+"label": "국내 - 내년 성장률 전망",
+"start": 313.51,
+"end": 340.87
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 362.79,
-"end": 377.72
+"start": 341.87,
+"end": 354.85
 }
 ]
