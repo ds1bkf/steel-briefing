@@ -3,96 +3,84 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 7.43
+"end": 6.52
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 8.43,
-"end": 31.42
+"start": 7.52,
+"end": 34.23
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 31.92,
-"end": 41.14
+"start": 34.73,
+"end": 44.48
 },
 {
 "group": "global",
-"label": "세계 - 미국 11월 소비자물가",
-"start": 42.14,
-"end": 76.77
+"label": "세계 - 국제유가 넉 달 만의 최저",
+"start": 45.48,
+"end": 78.24
 },
 {
 "group": "global",
-"label": "세계 - 미중 무역휴전",
-"start": 77.27,
-"end": 112.74
+"label": "세계 - 미국 무역대표 한국 원산지 세탁 지목",
+"start": 78.74,
+"end": 115.91
 },
 {
 "group": "global",
-"label": "세계 - 중국 경제공작회의",
-"start": 113.24,
-"end": 146.58
+"label": "세계 - 엔화 19년 만의 약세",
+"start": 116.41,
+"end": 147.47
 },
 {
 "group": "steel",
-"label": "철강 - KS 원산지 표시",
-"start": 147.58,
-"end": 182.28
+"label": "철강 - 동국제강 포항공장 화재",
+"start": 148.47,
+"end": 187.47
 },
 {
 "group": "steel",
-"label": "철강 - 중국 철강 수출 단속",
-"start": 182.78,
-"end": 216.19
+"label": "철강 - 철근 유통가 74만원선 위협",
+"start": 187.97,
+"end": 222.79
 },
 {
 "group": "steel",
-"label": "철강 - 후판 100만원 호가",
-"start": 216.69,
-"end": 256.12
+"label": "철강 - 바오스틸 1월 열연값 동결",
+"start": 223.29,
+"end": 252.14
 },
 {
 "group": "steel",
-"label": "철강 - 미 후판 냉연 반덤핑 재심",
-"start": 256.62,
-"end": 284.03
-},
-{
-"group": "steel",
-"label": "철강 - 건설 체감경기 하락",
-"start": 284.53,
-"end": 319.04
-},
-{
-"group": "steel",
-"label": "철강 - 내년 철강 내수 전망",
-"start": 319.54,
-"end": 351.78
+"label": "철강 - 유정용강관 수출 증가",
+"start": 252.64,
+"end": 283.84
 },
 {
 "group": "domestic",
-"label": "국내 - 주담대 자본규제 강화",
-"start": 352.78,
-"end": 388.32
+"label": "국내 - 기촉법 25일 일몰",
+"start": 284.84,
+"end": 321.87
 },
 {
 "group": "domestic",
-"label": "국내 - 민간택지 미분양 매입확약",
-"start": 388.82,
-"end": 422.16
+"label": "국내 - 가계부채 비율 10년 만의 최저",
+"start": 322.37,
+"end": 358.37
 },
 {
 "group": "domestic",
-"label": "국내 - 현대엔지니어링 집행정지",
-"start": 422.66,
-"end": 455.66
+"label": "국내 - 12월 초순 수출 역대 최대",
+"start": 358.87,
+"end": 389.93
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 456.66,
-"end": 473.41
+"start": 390.93,
+"end": 406.58
 }
 ]
