@@ -3,84 +3,102 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.52
+"end": 7.24
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.52,
-"end": 34.23
+"start": 8.24,
+"end": 27.85
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 34.73,
-"end": 44.48
+"start": 28.35,
+"end": 38.36
 },
 {
 "group": "global",
-"label": "세계 - 국제유가 넉 달 만의 최저",
-"start": 45.48,
-"end": 78.24
+"label": "세계 - 주요국 추가 긴축",
+"start": 39.36,
+"end": 66.64
 },
 {
 "group": "global",
-"label": "세계 - 미국 무역대표 한국 원산지 세탁 지목",
-"start": 78.74,
-"end": 115.91
-},
-{
-"group": "global",
-"label": "세계 - 엔화 19년 만의 약세",
-"start": 116.41,
-"end": 147.47
+"label": "세계 - 주요 20개국 정상회의 미중 공방",
+"start": 67.14,
+"end": 96.57
 },
 {
 "group": "steel",
-"label": "철강 - 동국제강 포항공장 화재",
-"start": 148.47,
-"end": 187.47
+"label": "철강 - 철스크랩 매입가 엇갈려",
+"start": 97.57,
+"end": 126.15
 },
 {
 "group": "steel",
-"label": "철강 - 철근 유통가 74만원선 위협",
-"start": 187.97,
-"end": 222.79
+"label": "철강 - 수입 철근 재고 증가",
+"start": 126.65,
+"end": 148.92
 },
 {
 "group": "steel",
-"label": "철강 - 바오스틸 1월 열연값 동결",
-"start": 223.29,
-"end": 252.14
+"label": "철강 - 안산 건설사 당좌거래정지",
+"start": 149.42,
+"end": 173.21
 },
 {
 "group": "steel",
-"label": "철강 - 유정용강관 수출 증가",
-"start": 252.64,
-"end": 283.84
+"label": "철강 - 판재 수입 흐름",
+"start": 173.71,
+"end": 199.89
+},
+{
+"group": "steel",
+"label": "철강 - 중국 유통재고 감소",
+"start": 200.39,
+"end": 225.35
+},
+{
+"group": "steel",
+"label": "철강 - 리오틴토 철광석 판매 상향",
+"start": 225.85,
+"end": 253.52
+},
+{
+"group": "steel",
+"label": "철강 - 베트남 철강 수입 감소",
+"start": 254.02,
+"end": 277.62
 },
 {
 "group": "domestic",
-"label": "국내 - 기촉법 25일 일몰",
-"start": 284.84,
-"end": 321.87
+"label": "국내 - 공정위 건설사 현장조사",
+"start": 278.62,
+"end": 306.89
 },
 {
 "group": "domestic",
-"label": "국내 - 가계부채 비율 10년 만의 최저",
-"start": 322.37,
-"end": 358.37
+"label": "국내 - 목동 재건축 수주",
+"start": 307.39,
+"end": 340.27
 },
 {
 "group": "domestic",
-"label": "국내 - 12월 초순 수출 역대 최대",
-"start": 358.87,
-"end": 389.93
+"label": "국내 - 토지거래허가구역 연장",
+"start": 340.77,
+"end": 363.71
+},
+{
+"group": "domestic",
+"label": "국내 - 정년 연장 입법 반대",
+"start": 364.21,
+"end": 387.28
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 390.93,
-"end": 406.58
+"start": 388.28,
+"end": 405.75
 }
 ]
