@@ -3,102 +3,102 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 7.24
+"end": 6.52
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 8.24,
-"end": 27.85
+"start": 7.52,
+"end": 28.9
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 28.35,
-"end": 38.36
+"start": 29.4,
+"end": 40.52
 },
 {
 "group": "global",
-"label": "세계 - 주요국 추가 긴축",
-"start": 39.36,
-"end": 66.64
+"label": "세계 - 중국 11월 경제지표 부진",
+"start": 41.52,
+"end": 73.48
 },
 {
 "group": "global",
-"label": "세계 - 주요 20개국 정상회의 미중 공방",
-"start": 67.14,
-"end": 96.57
+"label": "세계 - 유럽 산업가속화법",
+"start": 73.98,
+"end": 101.46
+},
+{
+"group": "global",
+"label": "세계 - 11월 컨테이너 운임",
+"start": 101.96,
+"end": 125.6
 },
 {
 "group": "steel",
-"label": "철강 - 철스크랩 매입가 엇갈려",
-"start": 97.57,
-"end": 126.15
+"label": "철강 - 중국산 에이치형강 쿼터 가격",
+"start": 126.6,
+"end": 155.91
 },
 {
 "group": "steel",
-"label": "철강 - 수입 철근 재고 증가",
-"start": 126.65,
-"end": 148.92
+"label": "철강 - 반덤핑에도 수입량 제자리",
+"start": 156.41,
+"end": 184.8
 },
 {
 "group": "steel",
-"label": "철강 - 안산 건설사 당좌거래정지",
-"start": 149.42,
-"end": 173.21
+"label": "철강 - 미국 철스크랩 400달러 돌파",
+"start": 185.3,
+"end": 214.68
 },
 {
 "group": "steel",
-"label": "철강 - 판재 수입 흐름",
-"start": 173.71,
-"end": 199.89
+"label": "철강 - 일본 동경제철 1월 가격",
+"start": 215.18,
+"end": 243.04
 },
 {
 "group": "steel",
-"label": "철강 - 중국 유통재고 감소",
-"start": 200.39,
-"end": 225.35
+"label": "철강 - 탄소강 배관재 유통가격",
+"start": 243.54,
+"end": 271.93
 },
 {
 "group": "steel",
-"label": "철강 - 리오틴토 철광석 판매 상향",
-"start": 225.85,
-"end": 253.52
-},
-{
-"group": "steel",
-"label": "철강 - 베트남 철강 수입 감소",
-"start": 254.02,
-"end": 277.62
+"label": "철강 - 캐나다 철강 관세 면제 요청",
+"start": 272.43,
+"end": 296.07
 },
 {
 "group": "domestic",
-"label": "국내 - 공정위 건설사 현장조사",
-"start": 278.62,
-"end": 306.89
+"label": "국내 - 환율 하루 22원 급등",
+"start": 297.07,
+"end": 323.26
 },
 {
 "group": "domestic",
-"label": "국내 - 목동 재건축 수주",
-"start": 307.39,
-"end": 340.27
+"label": "국내 - 한국은행 11월 의사록",
+"start": 323.76,
+"end": 349.1
 },
 {
 "group": "domestic",
-"label": "국내 - 토지거래허가구역 연장",
-"start": 340.77,
-"end": 363.71
+"label": "국내 - 호남 반도체 국가산단",
+"start": 349.6,
+"end": 376.7
 },
 {
 "group": "domestic",
-"label": "국내 - 정년 연장 입법 반대",
-"start": 364.21,
-"end": 387.28
+"label": "국내 - 재건축 규제",
+"start": 377.2,
+"end": 405.52
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 388.28,
-"end": 405.75
+"start": 406.52,
+"end": 418.73
 }
 ]
