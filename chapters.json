@@ -3,102 +3,96 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.52
+"end": 6.64
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.52,
-"end": 28.9
+"start": 7.64,
+"end": 27.78
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 29.4,
-"end": 40.52
+"start": 28.28,
+"end": 37.49
 },
 {
 "group": "global",
-"label": "세계 - 중국 11월 경제지표 부진",
-"start": 41.52,
-"end": 73.48
+"label": "세계 - 걸프 유조선 피격과 유가",
+"start": 38.49,
+"end": 72.21
 },
 {
 "group": "global",
-"label": "세계 - 유럽 산업가속화법",
-"start": 73.98,
-"end": 101.46
-},
-{
-"group": "global",
-"label": "세계 - 11월 컨테이너 운임",
-"start": 101.96,
-"end": 125.6
+"label": "세계 - 유럽연합과 인도 자유무역협정",
+"start": 72.71,
+"end": 101.63
 },
 {
 "group": "steel",
-"label": "철강 - 중국산 에이치형강 쿼터 가격",
-"start": 126.6,
-"end": 155.91
+"label": "철강 - 철근 판매 부진과 재고",
+"start": 102.63,
+"end": 133.38
 },
 {
 "group": "steel",
-"label": "철강 - 반덤핑에도 수입량 제자리",
-"start": 156.41,
-"end": 184.8
+"label": "철강 - 엔화 약세와 일본산 열연",
+"start": 133.88,
+"end": 161.74
 },
 {
 "group": "steel",
-"label": "철강 - 미국 철스크랩 400달러 돌파",
-"start": 185.3,
-"end": 214.68
+"label": "철강 - 브라질 냉연 반덤핑 조사",
+"start": 162.24,
+"end": 191.09
 },
 {
 "group": "steel",
-"label": "철강 - 일본 동경제철 1월 가격",
-"start": 215.18,
-"end": 243.04
+"label": "철강 - 에이치형강 미국 수출",
+"start": 191.59,
+"end": 222.57
 },
 {
 "group": "steel",
-"label": "철강 - 탄소강 배관재 유통가격",
-"start": 243.54,
-"end": 271.93
+"label": "철강 - 컬러강판 출하 감소",
+"start": 223.07,
+"end": 252.71
 },
 {
 "group": "steel",
-"label": "철강 - 캐나다 철강 관세 면제 요청",
-"start": 272.43,
-"end": 296.07
+"label": "철강 - 유럽 철스크랩 수출 제한",
+"start": 253.21,
+"end": 283.16
+},
+{
+"group": "steel",
+"label": "철강 - 인도네시아 니켈 가격",
+"start": 283.66,
+"end": 308.1
 },
 {
 "group": "domestic",
-"label": "국내 - 환율 하루 22원 급등",
-"start": 297.07,
-"end": 323.26
+"label": "국내 - 부실징후기업 17년 만에 최다",
+"start": 309.1,
+"end": 340.61
 },
 {
 "group": "domestic",
-"label": "국내 - 한국은행 11월 의사록",
-"start": 323.76,
-"end": 349.1
+"label": "국내 - 고속도로 건설계획",
+"start": 341.11,
+"end": 371.13
 },
 {
 "group": "domestic",
-"label": "국내 - 호남 반도체 국가산단",
-"start": 349.6,
-"end": 376.7
-},
-{
-"group": "domestic",
-"label": "국내 - 재건축 규제",
-"start": 377.2,
-"end": 405.52
+"label": "국내 - 건설현장 안전 점검",
+"start": 371.63,
+"end": 402.88
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 406.52,
-"end": 418.73
+"start": 403.88,
+"end": 416.55
 }
 ]
