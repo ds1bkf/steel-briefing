@@ -3,96 +3,96 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.64
+"end": 7.36
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.64,
-"end": 27.78
-},
-{
-"group": "weather",
-"label": "오늘 배차",
-"start": 28.28,
-"end": 37.49
+"start": 8.36,
+"end": 35.26
 },
 {
 "group": "global",
-"label": "세계 - 걸프 유조선 피격과 유가",
-"start": 38.49,
-"end": 72.21
+"label": "세계 - 유럽중앙은행 금리 인상",
+"start": 36.26,
+"end": 64.27
 },
 {
 "group": "global",
-"label": "세계 - 유럽연합과 인도 자유무역협정",
-"start": 72.71,
-"end": 101.63
+"label": "세계 - 미국과 중국 무역휴전",
+"start": 64.77,
+"end": 91.72
+},
+{
+"group": "global",
+"label": "세계 - 미국 중국차 판매 금지법",
+"start": 92.22,
+"end": 117.88
+},
+{
+"group": "global",
+"label": "세계 - 파푸아뉴기니 가스 사업",
+"start": 118.38,
+"end": 146.24
 },
 {
 "group": "steel",
-"label": "철강 - 철근 판매 부진과 재고",
-"start": 102.63,
-"end": 133.38
+"label": "철강 - 열연 유통가격 상승",
+"start": 147.24,
+"end": 176.16
 },
 {
 "group": "steel",
-"label": "철강 - 엔화 약세와 일본산 열연",
-"start": 133.88,
-"end": 161.74
+"label": "철강 - 제선원가 석 달째 하락",
+"start": 176.66,
+"end": 205.13
 },
 {
 "group": "steel",
-"label": "철강 - 브라질 냉연 반덤핑 조사",
-"start": 162.24,
-"end": 191.09
+"label": "철강 - 스테인리스 냉연 오퍼 하락",
+"start": 205.63,
+"end": 232.53
 },
 {
 "group": "steel",
-"label": "철강 - 에이치형강 미국 수출",
-"start": 191.59,
-"end": 222.57
+"label": "철강 - 태국 철스크랩 수출관세",
+"start": 233.03,
+"end": 257.32
 },
 {
 "group": "steel",
-"label": "철강 - 컬러강판 출하 감소",
-"start": 223.07,
-"end": 252.71
-},
-{
-"group": "steel",
-"label": "철강 - 유럽 철스크랩 수출 제한",
-"start": 253.21,
-"end": 283.16
-},
-{
-"group": "steel",
-"label": "철강 - 인도네시아 니켈 가격",
-"start": 283.66,
-"end": 308.1
+"label": "철강 - 중국 강재 가격 하락",
+"start": 257.82,
+"end": 281.65
 },
 {
 "group": "domestic",
-"label": "국내 - 부실징후기업 17년 만에 최다",
-"start": 309.1,
-"end": 340.61
+"label": "국내 - 지역별 전기요금 보류",
+"start": 282.65,
+"end": 310.28
 },
 {
 "group": "domestic",
-"label": "국내 - 고속도로 건설계획",
-"start": 341.11,
-"end": 371.13
+"label": "국내 - 은행 대출 연체율 상승",
+"start": 310.78,
+"end": 339.05
 },
 {
 "group": "domestic",
-"label": "국내 - 건설현장 안전 점검",
-"start": 371.63,
-"end": 402.88
+"label": "국내 - 건설업 매출 10퍼센트 감소",
+"start": 339.55,
+"end": 365.2
+},
+{
+"group": "domestic",
+"label": "국내 - 자동차 부품사 해외 자금 지원",
+"start": 365.7,
+"end": 394.55
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 403.88,
-"end": 416.55
+"start": 395.55,
+"end": 413.82
 }
 ]
