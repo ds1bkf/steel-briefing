@@ -1,96 +1,102 @@
 # -*- coding: utf-8 -*-
-"""ESP32 등 단순 HTTP 클라이언트용 평문 카운터 파일을 만든다.
+"""log/<난수 이름>.json 을 갱신한다. 숫자만 기록하며 개인정보는 다루지 않는다.
 
-abacus(외부 카운터)에서 '오늘 방문 수'와 '오늘 음성 재생 수'를 읽어
-log/<고정 난수 이름>.json 에 숫자만 기록한다.
-
-출력 형식(이 네 필드 외에는 절대 넣지 않는다):
-    {"ok":true,"today":42,"plays":17,"ts":1758300000}
-
-개인정보는 어떤 경로로도 들어오지 않는다. abacus는 정수 하나만 돌려주며
-이 스크립트는 IP·User-Agent·접속 기록을 읽지도 저장하지도 않는다.
+출력: {"t":기록시각(초), "a":n, "b":n, "x":{"YYYY-MM-DD":n,...}, "y":{...}}
+- 워크플로가 자주 깨워도 MIN_GAP 안이면 조회·커밋 없이 끝낸다.
+- 단, KST 날짜가 바뀐 뒤 첫 실행은 전날 값을 확정하려고 간격과 무관하게 기록한다.
+- 확정된 지난 날짜는 다시 조회하지 않는다. 조회에 실패한 값은 이전 값을 유지한다.
 """
 import io, json, os, sys, time
 import urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
-NS = "steelbrief-ds1bkf-live"          # tracker.js와 동일한 네임스페이스
+NS = "steelbrief-ds1bkf-live"
 OUT = "log/ad8a78f70dfa3cae4dd28b92.json"
-
-# 읽기 전용 엔드포인트. /hit/ 은 호출할 때마다 카운터를 1 올리므로
-# 이 스크립트에서는 어떤 경우에도 쓰지 않는다. 쓰면 통계가 망가진다.
+# 읽기 전용 주소. /hit/ 은 호출할 때마다 값이 1 올라가므로 쓰지 않는다.
 GET = "https://abacus.jasoncameron.dev/get/%s/%s"
 
-HEARTBEAT = 3600       # 숫자가 그대로여도 이 간격(초)마다 한 번은 ts를 갱신한다
-TIMEOUT = 15
-RETRIES = 3
-BACKOFF = (2, 5, 10)
+KST = timezone(timedelta(hours=9))
+MIN_GAP = 3 * 3600 - 300   # 약 3시간마다 기록
+DAYS = 35                  # 처음 채울 날짜 수
+KEEP = 400                 # 보관할 날짜 수
+TIMEOUT = 20
+BACKOFF = (3, 8, 15)
 
 
-def kst_today() -> str:
-    """tracker.js와 같은 KST 기준 날짜 키(YYYY-MM-DD)."""
-    return datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
-
-
-def fetch_count(key: str) -> int:
-    """카운터 값을 읽는다. 키가 아직 없으면(404) 0으로 본다."""
-    url = GET % (NS, key)
-    for i in range(RETRIES + 1):
+def fetch(key):
+    """정수 또는 None(조회 실패). 키가 없으면(404) 0."""
+    for i in range(len(BACKOFF) + 1):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "steel-briefing-device-json"})
+            req = urllib.request.Request(GET % (NS, key), headers={"User-Agent": "steel-briefing"})
             with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-                v = json.load(r).get("value", 0)
-            return max(0, int(v))
+                return max(0, int(json.load(r)["value"]))
         except urllib.error.HTTPError as e:
             if e.code == 404:
-                return 0                      # 그날 첫 방문 전에는 키가 없다
-            if not (e.code == 429 or 500 <= e.code < 600) or i == RETRIES:
-                raise
+                return 0
         except Exception:
-            if i == RETRIES:
-                raise
-        time.sleep(BACKOFF[min(i, len(BACKOFF) - 1)])
-    return 0
+            pass
+        if i < len(BACKOFF):
+            time.sleep(BACKOFF[i])
+    return None
 
 
-def read_prev(path: str):
+def load():
     try:
-        with io.open(path, encoding="utf-8") as f:
+        with io.open(OUT, encoding="utf-8") as f:
             d = json.load(f)
-        return int(d.get("today", -1)), int(d.get("plays", -1)), int(d.get("ts", 0))
+        if isinstance(d.get("x"), dict) and isinstance(d.get("y"), dict):
+            return d
     except Exception:
-        return None
+        pass
+    return {"t": 0, "a": None, "b": None, "x": {}, "y": {}}
 
 
-def main() -> int:
-    day = kst_today()
-    try:
-        today = fetch_count("d-" + day)
-        plays = fetch_count("play-d-" + day)
-    except Exception as e:
-        # abacus가 죽어도 기존 파일을 망가뜨리지 않는다. 기기는 ts로 오래됨을 안다.
-        print("카운터 조회 실패(%s: %s) — 기존 파일 유지" % (type(e).__name__, e))
+def main():
+    now = int(time.time())
+    today = datetime.fromtimestamp(now, KST).date()
+    d = load()
+    prev_day = datetime.fromtimestamp(d["t"], KST).date() if d["t"] else None
+    if prev_day == today and now - d["t"] < MIN_GAP:
+        print("간격 미달 - 생략")
         return 0
 
-    now = int(time.time())
-    prev = read_prev(OUT)
-    if prev is not None:
-        p_today, p_plays, p_ts = prev
-        if p_today == today and p_plays == plays and (now - p_ts) < HEARTBEAT:
-            print("변경 없음 (today=%d plays=%d, %d초 전 기록) — 쓰기 생략" % (today, plays, now - p_ts))
-            return 0
+    fails = 0
+    for field, key in (("a", "total"), ("b", "play-total")):
+        v = fetch(key)
+        if v is None:
+            fails += 1
+        else:
+            d[field] = v
+    for field, prefix in (("x", "d-"), ("y", "play-d-")):
+        box = d[field]
+        for i in range(DAYS):
+            day = today - timedelta(days=i)
+            ds = day.isoformat()
+            # 직전 기록일보다 앞선 날짜는 이미 확정된 값이다
+            if ds in box and prev_day is not None and day < prev_day:
+                continue
+            v = fetch(prefix + ds)
+            if v is None:
+                fails += 1
+                if day != today:
+                    box.pop(ds, None)      # 확정하지 못한 지난 날짜는 비워 두고 다음에 다시 받는다
+            else:
+                box[ds] = v
+            time.sleep(0.4)
+            if fails >= 6:
+                print("조회 실패가 많아 중단 - 기존 파일 유지")
+                return 0
+        for ds in sorted(box)[:-KEEP]:
+            del box[ds]
+        d[field] = dict(sorted(box.items()))
+    if today.isoformat() not in d["x"] or d["a"] is None:
+        print("핵심 값 조회 실패 - 기존 파일 유지")
+        return 0
 
-    payload = {"ok": True, "today": today, "plays": plays, "ts": now}
-    # 공백 없이 직렬화해야 200바이트 제한에 여유가 생긴다
-    body = json.dumps(payload, separators=(",", ":"), ensure_ascii=False)
-
-    assert set(payload) == {"ok", "today", "plays", "ts"}, "허용되지 않은 필드"
-    assert len(body.encode("utf-8")) <= 200, "200바이트 초과"
-
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    d["t"] = now
     with io.open(OUT, "w", encoding="utf-8", newline="") as f:
-        f.write(body)
-    print("기록: %s (%d바이트) %s" % (body, len(body.encode("utf-8")), OUT))
+        f.write(json.dumps(d, separators=(",", ":")))
+    print("기록 완료, 실패 %d건" % fails)
     return 0
 
 
