@@ -3,96 +3,90 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 7.36
+"end": 6.57
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 8.36,
-"end": 35.26
+"start": 7.57,
+"end": 37.9
 },
 {
 "group": "global",
-"label": "세계 - 유럽중앙은행 금리 인상",
-"start": 36.26,
-"end": 64.27
+"label": "세계 - 한미 정상회담 무역 압박",
+"start": 38.9,
+"end": 67.42
 },
 {
 "group": "global",
-"label": "세계 - 미국과 중국 무역휴전",
-"start": 64.77,
-"end": 91.72
+"label": "세계 - 일본은행 금리 인상",
+"start": 67.92,
+"end": 95.66
 },
 {
 "group": "global",
-"label": "세계 - 미국 중국차 판매 금지법",
-"start": 92.22,
-"end": 117.88
-},
-{
-"group": "global",
-"label": "세계 - 파푸아뉴기니 가스 사업",
-"start": 118.38,
-"end": 146.24
+"label": "세계 - 중국 내년 성장률 전망",
+"start": 96.16,
+"end": 127.36
 },
 {
 "group": "steel",
-"label": "철강 - 열연 유통가격 상승",
-"start": 147.24,
-"end": 176.16
+"label": "철강 - 제물포구 산업위기 지역 지정",
+"start": 128.36,
+"end": 165.13
 },
 {
 "group": "steel",
-"label": "철강 - 제선원가 석 달째 하락",
-"start": 176.66,
-"end": 205.13
+"label": "철강 - 12월 봉형강 유통가",
+"start": 165.63,
+"end": 200.52
 },
 {
 "group": "steel",
-"label": "철강 - 스테인리스 냉연 오퍼 하락",
-"start": 205.63,
-"end": 232.53
+"label": "철강 - 11월 후판 수입",
+"start": 201.02,
+"end": 234.94
 },
 {
 "group": "steel",
-"label": "철강 - 태국 철스크랩 수출관세",
-"start": 233.03,
-"end": 257.32
+"label": "철강 - 수입 스테인리스 통관량",
+"start": 235.44,
+"end": 270.33
 },
 {
 "group": "steel",
-"label": "철강 - 중국 강재 가격 하락",
-"start": 257.82,
-"end": 281.65
+"label": "철강 - 베트남 호아팟 도금재 증설",
+"start": 270.83,
+"end": 303.33
+},
+{
+"group": "steel",
+"label": "철강 - 미국철강협회 관세 요구",
+"start": 303.83,
+"end": 337.48
 },
 {
 "group": "domestic",
-"label": "국내 - 지역별 전기요금 보류",
-"start": 282.65,
-"end": 310.28
+"label": "국내 - 한은 긴축 유지 보고서",
+"start": 338.48,
+"end": 375.12
 },
 {
 "group": "domestic",
-"label": "국내 - 은행 대출 연체율 상승",
-"start": 310.78,
-"end": 339.05
+"label": "국내 - 새해 가계대출 한도",
+"start": 375.62,
+"end": 404.54
 },
 {
 "group": "domestic",
-"label": "국내 - 건설업 매출 10퍼센트 감소",
-"start": 339.55,
-"end": 365.2
-},
-{
-"group": "domestic",
-"label": "국내 - 자동차 부품사 해외 자금 지원",
-"start": 365.7,
-"end": 394.55
+"label": "국내 - 정년연장 상생고용추진단",
+"start": 405.04,
+"end": 438.04
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 395.55,
-"end": 413.82
+"start": 439.04,
+"end": 457.88
 }
 ]
