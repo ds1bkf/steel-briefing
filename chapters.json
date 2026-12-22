@@ -3,84 +3,84 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.52
+"end": 6.71
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.52,
-"end": 34.47
+"start": 7.71,
+"end": 34.74
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 34.97,
-"end": 45.29
+"start": 35.24,
+"end": 45.44
 },
 {
 "group": "global",
 "label": "세계 - 미 반도체 수출통제법",
-"start": 46.29,
-"end": 83.97
+"start": 46.44,
+"end": 84.64
 },
 {
 "group": "steel",
 "label": "철강 - 지방 공장 전기요금 인하",
-"start": 84.97,
-"end": 119.94
+"start": 85.64,
+"end": 119.7
 },
 {
 "group": "steel",
 "label": "철강 - 중국산 열연 수입 증가",
-"start": 120.44,
-"end": 151.88
+"start": 120.2,
+"end": 151.9
 },
 {
 "group": "steel",
 "label": "철강 - 대한제강·와이케이스틸 통합",
-"start": 152.38,
-"end": 176.55
+"start": 152.4,
+"end": 175.28
 },
 {
 "group": "steel",
 "label": "철강 - 인천항 수입 철근 재고",
-"start": 177.05,
-"end": 201.6
+"start": 175.78,
+"end": 200.47
 },
 {
 "group": "steel",
 "label": "철강 - 11월 세계 조강 생산",
-"start": 202.1,
-"end": 229.2
+"start": 200.97,
+"end": 228.07
 },
 {
 "group": "domestic",
 "label": "국내 - 기촉법 연장 표결",
-"start": 230.2,
-"end": 258.85
+"start": 229.07,
+"end": 257.72
 },
 {
 "group": "domestic",
 "label": "국내 - 내년 경제정책방향",
-"start": 259.35,
-"end": 290.41
+"start": 258.22,
+"end": 286.95
 },
 {
 "group": "domestic",
 "label": "국내 - 공공조달 규제 손질",
-"start": 290.91,
-"end": 320.67
+"start": 287.45,
+"end": 319.49
 },
 {
 "group": "domestic",
 "label": "국내 - 11월 생산자물가",
-"start": 321.17,
-"end": 343.85
+"start": 319.99,
+"end": 342.53
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 344.85,
-"end": 359.85
+"start": 343.53,
+"end": 358.53
 }
 ]
