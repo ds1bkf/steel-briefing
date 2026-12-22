@@ -3,78 +3,84 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.71
+"end": 6.52
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.71,
-"end": 33.44
+"start": 7.52,
+"end": 34.47
+},
+{
+"group": "weather",
+"label": "오늘 배차",
+"start": 34.97,
+"end": 45.29
 },
 {
 "group": "global",
-"label": "세계 - 중동 전쟁과 유가",
-"start": 34.44,
-"end": 64.13
-},
-{
-"group": "global",
-"label": "세계 - 미국 금리",
-"start": 64.63,
-"end": 94.32
+"label": "세계 - 미 반도체 수출통제법",
+"start": 46.29,
+"end": 83.97
 },
 {
 "group": "steel",
-"label": "철강 - 철스크랩 구매가 인하",
-"start": 95.32,
-"end": 119.41
+"label": "철강 - 지방 공장 전기요금 인하",
+"start": 84.97,
+"end": 119.94
 },
 {
 "group": "steel",
-"label": "철강 - 베트남산 에이치형강",
-"start": 119.91,
-"end": 141.08
+"label": "철강 - 중국산 열연 수입 증가",
+"start": 120.44,
+"end": 151.88
 },
 {
 "group": "steel",
-"label": "철강 - 철근 수요",
-"start": 141.58,
-"end": 163.54
+"label": "철강 - 대한제강·와이케이스틸 통합",
+"start": 152.38,
+"end": 176.55
 },
 {
 "group": "steel",
-"label": "철강 - 1분기 전기요금 동결",
-"start": 164.04,
-"end": 187.68
+"label": "철강 - 인천항 수입 철근 재고",
+"start": 177.05,
+"end": 201.6
 },
 {
 "group": "steel",
-"label": "철강 - 유럽연합 쿼터 재배분",
-"start": 188.18,
-"end": 209.35
+"label": "철강 - 11월 세계 조강 생산",
+"start": 202.1,
+"end": 229.2
 },
 {
 "group": "domestic",
-"label": "국내 - 12월 수출 역대 최대",
-"start": 210.35,
-"end": 238.21
+"label": "국내 - 기촉법 연장 표결",
+"start": 230.2,
+"end": 258.85
 },
 {
 "group": "domestic",
-"label": "국내 - 1기 신도시 재건축",
-"start": 238.71,
-"end": 261.78
+"label": "국내 - 내년 경제정책방향",
+"start": 259.35,
+"end": 290.41
 },
 {
 "group": "domestic",
-"label": "국내 - 충남 경제자유구역",
-"start": 262.28,
-"end": 286.37
+"label": "국내 - 공공조달 규제 손질",
+"start": 290.91,
+"end": 320.67
+},
+{
+"group": "domestic",
+"label": "국내 - 11월 생산자물가",
+"start": 321.17,
+"end": 343.85
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 287.37,
-"end": 301.92
+"start": 344.85,
+"end": 359.85
 }
 ]
