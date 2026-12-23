@@ -3,90 +3,90 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.98
+"end": 6.9
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.98,
-"end": 31.5
+"start": 7.9,
+"end": 31.42
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 32.0,
-"end": 39.65
+"start": 31.92,
+"end": 39.58
 },
 {
 "group": "global",
 "label": "세계 - 미중 무역휴전 연장",
-"start": 40.65,
-"end": 71.32
+"start": 40.58,
+"end": 71.97
 },
 {
 "group": "global",
 "label": "세계 - 일본 역대 최대 예산",
-"start": 71.82,
-"end": 98.58
+"start": 72.47,
+"end": 98.85
 },
 {
 "group": "steel",
 "label": "철강 - 세아제강 1월 강관 인상",
-"start": 99.58,
-"end": 125.7
+"start": 99.85,
+"end": 123.49
 },
 {
 "group": "steel",
 "label": "철강 - 12월 넷째 주 유통가격",
-"start": 126.2,
-"end": 151.54
+"start": 123.99,
+"end": 148.16
 },
 {
 "group": "steel",
 "label": "철강 - 한국철강 창원공장 보수",
-"start": 152.04,
-"end": 178.56
+"start": 148.66,
+"end": 175.18
 },
 {
 "group": "steel",
 "label": "철강 - 일본 고베제강 인상",
-"start": 179.06,
-"end": 207.79
+"start": 175.68,
+"end": 205.63
 },
 {
 "group": "steel",
 "label": "철강 - 3분기 건설공사 계약",
-"start": 208.29,
-"end": 233.18
+"start": 206.13,
+"end": 231.93
 },
 {
 "group": "domestic",
 "label": "국내 - 기촉법 국회 통과",
-"start": 234.18,
-"end": 263.36
+"start": 232.93,
+"end": 263.14
 },
 {
 "group": "domestic",
 "label": "국내 - 공공공사 대금 30일 현금",
-"start": 263.86,
-"end": 288.03
+"start": 263.64,
+"end": 287.88
 },
 {
 "group": "domestic",
 "label": "국내 - 기준금리 전망과 집값",
-"start": 288.53,
-"end": 318.82
+"start": 288.38,
+"end": 318.67
 },
 {
 "group": "domestic",
 "label": "국내 - 공공기관 174곳 지방 이전",
-"start": 319.32,
-"end": 343.41
+"start": 319.17,
+"end": 344.56
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 344.41,
-"end": 356.03
+"start": 345.56,
+"end": 357.78
 }
 ]
