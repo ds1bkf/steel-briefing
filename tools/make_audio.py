@@ -12,7 +12,7 @@ VOICE_BY_GROUP = {
     "weather":  "ko-KR-Chirp3-HD-Sulafat",    # 진행자(여)
     "global":   "ko-KR-Chirp3-HD-Charon",     # 세계(남)
     "steel":    "ko-KR-Chirp3-HD-Leda",       # 철강(여)
-    "domestic": "ko-KR-Chirp3-HD-Rasalgethi", # 국내(남)
+    "domestic": "ko-KR-Chirp3-HD-Zubenelgenubi", # 국내(남)
     "outro":    "ko-KR-Chirp3-HD-Sulafat",    # 진행자(여) — 오프닝과 동일
 }
 VOICE_FALLBACK = os.environ.get("TTS_VOICE", "ko-KR-Chirp3-HD-Sulafat")
@@ -27,7 +27,7 @@ API = "https://texttospeech.googleapis.com/v1/text:synthesize"
 TAKES = max(1, int(os.environ.get("TTS_TAKES", "3")))
 WORKERS = 4
 # 섹터별 기준 음높이(Hz). 값이 없으면 그날 합성본들의 중앙값을 기준으로 삼는다.
-TARGET_F0 = {"intro": 249, "weather": 227, "steel": 224, "outro": 231}
+TARGET_F0 = {"intro": 249, "weather": 227, "global": 123, "steel": 224, "outro": 231}
 
 # 구글 API 호출이 일시적으로 끊기는 일이 있다. 재시도가 없으면 단락 하나 때문에
 # 런 전체가 죽어 그날 음성이 아예 생성되지 않는다.
