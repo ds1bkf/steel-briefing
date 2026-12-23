@@ -3,84 +3,90 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.71
+"end": 6.98
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.71,
-"end": 34.66
+"start": 7.98,
+"end": 33.82
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 35.16,
-"end": 45.36
+"start": 34.32,
+"end": 42.05
 },
 {
 "group": "global",
-"label": "세계 - 미 반도체 수출통제법",
-"start": 46.36,
-"end": 85.6
+"label": "세계 - 미중 무역휴전 연장",
+"start": 43.05,
+"end": 72.81
+},
+{
+"group": "global",
+"label": "세계 - 일본 역대 최대 예산",
+"start": 73.31,
+"end": 100.6
 },
 {
 "group": "steel",
-"label": "철강 - 지방 공장 전기요금 인하",
-"start": 86.6,
-"end": 122.15
+"label": "철강 - 세아제강 1월 강관 인상",
+"start": 101.6,
+"end": 127.14
 },
 {
 "group": "steel",
-"label": "철강 - 중국산 열연 수입 증가",
-"start": 122.65,
-"end": 153.32
+"label": "철강 - 12월 넷째 주 유통가격",
+"start": 127.64,
+"end": 152.98
 },
 {
 "group": "steel",
-"label": "철강 - 대한제강·와이케이스틸 통합",
-"start": 153.82,
-"end": 177.0
+"label": "철강 - 한국철강 창원공장 보수",
+"start": 153.48,
+"end": 178.75
 },
 {
 "group": "steel",
-"label": "철강 - 인천항 수입 철근 재고",
-"start": 177.5,
-"end": 204.34
+"label": "철강 - 일본 고베제강 인상",
+"start": 179.25,
+"end": 207.52
 },
 {
 "group": "steel",
-"label": "철강 - 11월 세계 조강 생산",
-"start": 204.84,
-"end": 231.55
+"label": "철강 - 3분기 건설공사 계약",
+"start": 208.02,
+"end": 232.46
 },
 {
 "group": "domestic",
-"label": "국내 - 기촉법 연장 표결",
-"start": 232.55,
-"end": 259.12
+"label": "국내 - 기촉법 국회 통과",
+"start": 233.46,
+"end": 265.42
 },
 {
 "group": "domestic",
-"label": "국내 - 내년 경제정책방향",
-"start": 259.62,
-"end": 289.83
+"label": "국내 - 공공공사 대금 30일 현금",
+"start": 265.92,
+"end": 293.55
 },
 {
 "group": "domestic",
-"label": "국내 - 공공조달 규제 손질",
-"start": 290.33,
-"end": 323.86
+"label": "국내 - 기준금리 전망과 집값",
+"start": 294.05,
+"end": 324.0
 },
 {
 "group": "domestic",
-"label": "국내 - 11월 생산자물가",
-"start": 324.36,
-"end": 347.04
+"label": "국내 - 공공기관 174곳 지방 이전",
+"start": 324.5,
+"end": 352.63
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 348.04,
-"end": 364.14
+"start": 353.63,
+"end": 367.21
 }
 ]
