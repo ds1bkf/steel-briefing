@@ -3,90 +3,102 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 7.02
+"end": 6.57
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 8.02,
-"end": 33.1
+"start": 7.57,
+"end": 32.0
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 33.6,
-"end": 41.52
+"start": 32.5,
+"end": 40.88
 },
 {
 "group": "global",
-"label": "세계 - 미중 무역휴전 연장",
-"start": 42.52,
-"end": 73.96
+"label": "세계 - 중국 주택정책",
+"start": 41.88,
+"end": 70.92
 },
 {
 "group": "global",
-"label": "세계 - 일본 역대 최대 예산",
-"start": 74.46,
-"end": 101.3
+"label": "세계 - 중국 공업이익 둔화",
+"start": 71.42,
+"end": 99.04
+},
+{
+"group": "global",
+"label": "세계 - 일본은행 추가 인상 방침",
+"start": 99.54,
+"end": 129.88
 },
 {
 "group": "steel",
-"label": "철강 - 세아제강 1월 강관 인상",
-"start": 102.3,
-"end": 127.64
+"label": "철강 - 1월 철근 기준가격",
+"start": 130.88,
+"end": 160.9
 },
 {
 "group": "steel",
-"label": "철강 - 12월 넷째 주 유통가격",
-"start": 128.14,
-"end": 152.31
+"label": "철강 - 에이치형강 수요와 중국산",
+"start": 161.4,
+"end": 189.67
 },
 {
 "group": "steel",
-"label": "철강 - 한국철강 창원공장 보수",
-"start": 152.81,
-"end": 179.33
+"label": "철강 - 중국 재고 증가와 가격 하락",
+"start": 190.17,
+"end": 220.92
 },
 {
 "group": "steel",
-"label": "철강 - 일본 고베제강 인상",
-"start": 179.83,
-"end": 207.38
+"label": "철강 - 내년 아파트 분양 감소",
+"start": 221.42,
+"end": 252.74
 },
 {
 "group": "steel",
-"label": "철강 - 3분기 건설공사 계약",
-"start": 207.88,
-"end": 233.68
+"label": "철강 - 포테스큐 철광석 협상 타결",
+"start": 253.24,
+"end": 279.88
+},
+{
+"group": "steel",
+"label": "철강 - 브라질 스테인리스 반덤핑",
+"start": 280.38,
+"end": 309.34
 },
 {
 "group": "domestic",
-"label": "국내 - 기촉법 국회 통과",
-"start": 234.68,
-"end": 263.07
+"label": "국내 - 한은 내년 운영방향",
+"start": 310.34,
+"end": 337.56
 },
 {
 "group": "domestic",
-"label": "국내 - 공공공사 대금 30일 현금",
-"start": 263.57,
-"end": 287.48
+"label": "국내 - 1분기 제조업 경기전망",
+"start": 338.06,
+"end": 369.12
 },
 {
 "group": "domestic",
-"label": "국내 - 기준금리 전망과 집값",
-"start": 287.98,
-"end": 316.9
+"label": "국내 - 석유 최고가격 동결",
+"start": 369.62,
+"end": 400.48
 },
 {
 "group": "domestic",
-"label": "국내 - 공공기관 174곳 지방 이전",
-"start": 317.4,
-"end": 342.79
+"label": "국내 - 산업안전 신고 포상금",
+"start": 400.98,
+"end": 431.0
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 343.79,
-"end": 356.0
+"start": 432.0,
+"end": 449.93
 }
 ]
