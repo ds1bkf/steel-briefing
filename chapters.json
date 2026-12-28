@@ -3,102 +3,96 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.57
+"end": 6.83
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.57,
-"end": 32.0
-},
-{
-"group": "weather",
-"label": "오늘 배차",
-"start": 32.5,
-"end": 40.88
+"start": 7.83,
+"end": 30.51
 },
 {
 "group": "global",
-"label": "세계 - 중국 주택정책",
-"start": 41.88,
-"end": 70.92
+"label": "세계 - 미국 쿠바 공습과 환율",
+"start": 31.51,
+"end": 62.3
 },
 {
 "group": "global",
-"label": "세계 - 중국 공업이익 둔화",
-"start": 71.42,
-"end": 99.04
+"label": "세계 - 컨테이너 운임 상승",
+"start": 62.8,
+"end": 91.65
 },
 {
 "group": "global",
-"label": "세계 - 일본은행 추가 인상 방침",
-"start": 99.54,
-"end": 129.88
+"label": "세계 - 미국 반도체 통제법과 희토류",
+"start": 92.15,
+"end": 121.46
 },
 {
 "group": "steel",
-"label": "철강 - 1월 철근 기준가격",
-"start": 130.88,
-"end": 160.9
+"label": "철강 - 12월 강관 수입",
+"start": 122.46,
+"end": 156.97
 },
 {
 "group": "steel",
-"label": "철강 - 에이치형강 수요와 중국산",
-"start": 161.4,
-"end": 189.67
+"label": "철강 - 수입 철근 재고 감소",
+"start": 157.47,
+"end": 186.51
 },
 {
 "group": "steel",
-"label": "철강 - 중국 재고 증가와 가격 하락",
-"start": 190.17,
-"end": 220.92
+"label": "철강 - 내년 철강 내수 전망",
+"start": 187.01,
+"end": 215.98
 },
 {
 "group": "steel",
-"label": "철강 - 내년 아파트 분양 감소",
-"start": 221.42,
-"end": 252.74
+"label": "철강 - 미국 열연 가격과 캐나다 쿼터",
+"start": 216.48,
+"end": 246.69
 },
 {
 "group": "steel",
-"label": "철강 - 포테스큐 철광석 협상 타결",
-"start": 253.24,
-"end": 279.88
+"label": "철강 - 일본 철강 수출",
+"start": 247.19,
+"end": 279.81
 },
 {
 "group": "steel",
-"label": "철강 - 브라질 스테인리스 반덤핑",
-"start": 280.38,
-"end": 309.34
+"label": "철강 - 인도 열연 베트남 수출",
+"start": 280.31,
+"end": 309.49
+},
+{
+"group": "steel",
+"label": "철강 - 성분 분석 케이에스 개정",
+"start": 309.99,
+"end": 341.58
 },
 {
 "group": "domestic",
-"label": "국내 - 한은 내년 운영방향",
-"start": 310.34,
-"end": 337.56
+"label": "국내 - 탄소배출권 가격 조절",
+"start": 342.58,
+"end": 370.39
 },
 {
 "group": "domestic",
-"label": "국내 - 1분기 제조업 경기전망",
-"start": 338.06,
-"end": 369.12
+"label": "국내 - 엘에이치 1만가구 조기 착공",
+"start": 370.89,
+"end": 400.65
 },
 {
 "group": "domestic",
-"label": "국내 - 석유 최고가격 동결",
-"start": 369.62,
-"end": 400.48
-},
-{
-"group": "domestic",
-"label": "국내 - 산업안전 신고 포상금",
-"start": 400.98,
-"end": 431.0
+"label": "국내 - 중소기업 자금 사정",
+"start": 401.15,
+"end": 428.9
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 432.0,
-"end": 449.93
+"start": 429.9,
+"end": 446.34
 }
 ]
