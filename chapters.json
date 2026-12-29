@@ -3,96 +3,90 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.83
+"end": 6.9
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.83,
-"end": 30.51
+"start": 7.9,
+"end": 34.09
+},
+{
+"group": "weather",
+"label": "오늘 배차",
+"start": 34.59,
+"end": 47.96
 },
 {
 "group": "global",
-"label": "세계 - 미국 쿠바 공습과 환율",
-"start": 31.51,
-"end": 62.3
+"label": "세계 - 중국 완커 채무조정",
+"start": 48.96,
+"end": 80.92
 },
 {
 "group": "global",
-"label": "세계 - 컨테이너 운임 상승",
-"start": 62.8,
-"end": 91.65
-},
-{
-"group": "global",
-"label": "세계 - 미국 반도체 통제법과 희토류",
-"start": 92.15,
-"end": 121.46
+"label": "세계 - 호르무즈 선박 피격",
+"start": 81.42,
+"end": 111.71
 },
 {
 "group": "steel",
-"label": "철강 - 12월 강관 수입",
-"start": 122.46,
-"end": 156.97
+"label": "철강 - 현대제철 열연 인상",
+"start": 112.71,
+"end": 145.86
 },
 {
 "group": "steel",
-"label": "철강 - 수입 철근 재고 감소",
-"start": 157.47,
-"end": 186.51
+"label": "철강 - 철근 제강사 보수",
+"start": 146.36,
+"end": 179.43
 },
 {
 "group": "steel",
-"label": "철강 - 내년 철강 내수 전망",
-"start": 187.01,
-"end": 215.98
+"label": "철강 - 철스크랩 매입 조건",
+"start": 179.93,
+"end": 211.25
 },
 {
 "group": "steel",
-"label": "철강 - 미국 열연 가격과 캐나다 쿼터",
-"start": 216.48,
-"end": 246.69
+"label": "철강 - 미국 강관 반덤핑",
+"start": 211.75,
+"end": 241.96
 },
 {
 "group": "steel",
-"label": "철강 - 일본 철강 수출",
-"start": 247.19,
-"end": 279.81
+"label": "철강 - 호주 도금강판 판정",
+"start": 242.46,
+"end": 269.1
 },
 {
 "group": "steel",
-"label": "철강 - 인도 열연 베트남 수출",
-"start": 280.31,
-"end": 309.49
-},
-{
-"group": "steel",
-"label": "철강 - 성분 분석 케이에스 개정",
-"start": 309.99,
-"end": 341.58
+"label": "철강 - 인도네시아 니켈",
+"start": 269.6,
+"end": 296.24
 },
 {
 "group": "domestic",
-"label": "국내 - 탄소배출권 가격 조절",
-"start": 342.58,
-"end": 370.39
+"label": "국내 - 중소기업 대출금리",
+"start": 297.24,
+"end": 326.74
 },
 {
 "group": "domestic",
-"label": "국내 - 엘에이치 1만가구 조기 착공",
-"start": 370.89,
-"end": 400.65
+"label": "국내 - 건설 하도급 임금",
+"start": 327.24,
+"end": 363.24
 },
 {
 "group": "domestic",
-"label": "국내 - 중소기업 자금 사정",
-"start": 401.15,
-"end": 428.9
+"label": "국내 - 건설업 폐업",
+"start": 363.74,
+"end": 390.0
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 429.9,
-"end": 446.34
+"start": 391.0,
+"end": 403.26
 }
 ]
