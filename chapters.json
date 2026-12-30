@@ -3,90 +3,96 @@
 "group": "intro",
 "label": "여는 말",
 "start": 1.0,
-"end": 6.9
+"end": 6.52
 },
 {
 "group": "weather",
 "label": "오늘 날씨",
-"start": 7.9,
-"end": 34.09
+"start": 7.52,
+"end": 31.11
 },
 {
 "group": "weather",
 "label": "오늘 배차",
-"start": 34.59,
-"end": 47.96
+"start": 31.61,
+"end": 44.93
 },
 {
 "group": "global",
-"label": "세계 - 중국 완커 채무조정",
-"start": 48.96,
-"end": 80.92
+"label": "세계 - 연준 추가 인상 시사",
+"start": 45.93,
+"end": 77.71
 },
 {
 "group": "global",
-"label": "세계 - 호르무즈 선박 피격",
-"start": 81.42,
-"end": 111.71
+"label": "세계 - 중국 보조금 개편",
+"start": 78.21,
+"end": 105.57
 },
 {
 "group": "steel",
-"label": "철강 - 현대제철 열연 인상",
-"start": 112.71,
-"end": 145.86
+"label": "철강 - 후판 100만원 무산",
+"start": 106.57,
+"end": 135.3
 },
 {
 "group": "steel",
-"label": "철강 - 철근 제강사 보수",
-"start": 146.36,
-"end": 179.43
+"label": "철강 - 데이터센터용 형강",
+"start": 135.8,
+"end": 166.66
 },
 {
 "group": "steel",
-"label": "철강 - 철스크랩 매입 조건",
-"start": 179.93,
-"end": 211.25
+"label": "철강 - 철근 제강사 운영 변화",
+"start": 167.16,
+"end": 195.94
 },
 {
 "group": "steel",
-"label": "철강 - 미국 강관 반덤핑",
-"start": 211.75,
-"end": 241.96
+"label": "철강 - 중국 반제품 수출",
+"start": 196.44,
+"end": 227.68
 },
 {
 "group": "steel",
-"label": "철강 - 호주 도금강판 판정",
-"start": 242.46,
-"end": 269.1
+"label": "철강 - EU 쿼터 소진",
+"start": 228.18,
+"end": 256.84
 },
 {
 "group": "steel",
-"label": "철강 - 인도네시아 니켈",
-"start": 269.6,
-"end": 296.24
+"label": "철강 - 유럽 아연 프리미엄",
+"start": 257.34,
+"end": 283.72
+},
+{
+"group": "steel",
+"label": "철강 - 철강산업 기본계획",
+"start": 284.22,
+"end": 318.2
 },
 {
 "group": "domestic",
-"label": "국내 - 중소기업 대출금리",
-"start": 297.24,
-"end": 326.74
+"label": "국내 - 공사대금 직접 지급",
+"start": 319.2,
+"end": 351.17
 },
 {
 "group": "domestic",
-"label": "국내 - 건설 하도급 임금",
-"start": 327.24,
-"end": 363.24
+"label": "국내 - 11월 소비·설비투자 감소",
+"start": 351.67,
+"end": 382.99
 },
 {
 "group": "domestic",
-"label": "국내 - 건설업 폐업",
-"start": 363.74,
-"end": 390.0
+"label": "국내 - 산재 인정 범위 확대",
+"start": 383.49,
+"end": 411.88
 },
 {
 "group": "outro",
 "label": "닫는 말",
-"start": 391.0,
-"end": 403.26
+"start": 412.88,
+"end": 428.79
 }
 ]
